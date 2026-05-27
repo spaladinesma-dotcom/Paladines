@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakura Bites</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#fff5f5;
+      color:#333;
+    }
+
+    header{
+      background:linear-gradient(90deg, #ff4d6d, #ff758f);
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    header h1{
+      font-size:3rem;
+    }
+
+    header p{
+      margin-top:10px;
+      font-size:1.2rem;
+    }
+
+    nav{
+      background:#222;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff758f;
+    }
+
+    .hero{
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    .hero img{
+      width:300px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .hero h2{
+      margin-top:20px;
+      font-size:2rem;
+      color:#ff4d6d;
+    }
+
+    .menu{
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .menu h2{
+      margin-bottom:30px;
+      font-size:2rem;
+    }
+
+    .cards{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:250px;
+      border-radius:15px;
+      padding:20px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      border-radius:15px;
+    }
+
+    .card h3{
+      margin:15px 0 10px;
+      color:#ff4d6d;
+    }
+
+    .btn{
+      background:#ff4d6d;
+      color:white;
+      border:none;
+      padding:10px 20px;
+      border-radius:10px;
+      cursor:pointer;
+      margin-top:10px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e63956;
+    }
+
+    #mensaje{
+      text-align:center;
+      margin-top:20px;
+      font-size:1.2rem;
+      color:#e63956;
+      font-weight:bold;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Sakura Bites 🍜</h1>
+    <p>Sabores asiáticos llenos de tradición y creatividad</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Menú</a>
+    <a href="#">Promociones</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=80&w=1000" alt="Comida Asiática">
+    <h2>¡Descubre el verdadero sabor de Asia!</h2>
+  </section>
+
+  <section class="menu">
+    <h2>Nuestros platos estrella ✨</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?q=80&w=1000" alt="Sushi">
+        <h3>Sushi Premium</h3>
+        <p>Rollos frescos con ingredientes de alta calidad.</p>
+        <button class="btn" onclick="ordenar('Sushi Premium')">Ordenar</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?q=80&w=1000" alt="Ramen">
+        <h3>Ramen Especial</h3>
+        <p>Caldo tradicional japonés lleno de sabor.</p>
+        <button class="btn" onclick="ordenar('Ramen Especial')">Ordenar</button>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908176997-431f5e7c2391?q=80&w=1000" alt="Mochis">
+        <h3>Mochis Dulces</h3>
+        <p>Postres japoneses suaves y deliciosos.</p>
+        <button class="btn" onclick="ordenar('Mochis Dulces')">Ordenar</button>
+      </div>
+
+    </div>
+
+    <p id="mensaje"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Sakura Bites | Emprendimiento de comida asiática 🍣</p>
+  </footer>
+
+  <script>
+    function ordenar(plato){
+      document.getElementById("mensaje").innerHTML =
+      "🛒 Has agregado " + plato + " a tu pedido.";
+    }
+  </script>
+
+</body>
+</html>
